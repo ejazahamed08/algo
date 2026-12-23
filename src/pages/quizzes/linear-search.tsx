@@ -48,7 +48,7 @@ export const QUESTIONS: LinearSearchQuestion[] = [
       "D) A search algorithm that uses a hash function to locate elements"
     ],
     answer: "B) A search algorithm that checks every element sequentially until the target is found or the list ends",
-    explanation: "Linear search examines each element of a list one by one, in order, comparing it to the target value, until a match is found or the entire list has been checked."
+    explanation: "Linear search examines each element of a list one by one, in order, comparing it to the target value, until a match is found or the entire list has been checked. For example, searching for 7 in [4, 2, 7, 1] checks 4, then 2, and stops when it finds 7 at index 2. Since worse case scenario, It will search through all elements once, thus the complexity is O(n) in terms of Big-O-notation."
   },
   {
     id: 2,

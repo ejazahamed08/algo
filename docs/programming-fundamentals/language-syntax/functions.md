@@ -173,8 +173,9 @@ print(greet())  # Output: Hello, World!
 Python also supports lambda (anonymous) functions for simple, one-line functions.
 
 ```python title="Lambda function in Python"
-add = lambda x, y: x + y
-print(add(2, 3))  # Output: 5
+numbers = [1, 2, 3, 4, 5]
+2xnumbers = map(lambda x: 2*x, numbers)
+print(2xnumbers)  # Output: [2, 4, 6, 8, 10]
 ```
 
   </TabItem>
